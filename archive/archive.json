@@ -1,0 +1,63 @@
+{
+    "archive_drop_config": {}, 
+    "archive_slots": {
+        "1": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 1, 
+            "max_value_limit_type": 0, 
+            "name": "\u73a9\u5bb6\u57fa\u7840\u4fe1\u606f", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "player", 
+            "week_date_limit": []
+        }, 
+        "2": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 2, 
+            "max_value_limit_type": 0, 
+            "name": "\u6a21\u5f0f\u89e3\u9501\u8fdb\u5ea6", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "player_game.mode", 
+            "week_date_limit": []
+        }, 
+        "3": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 3, 
+            "max_value_limit_type": 0, 
+            "name": "\u7763\u519b\u89e3\u9501\u8fdb\u5ea6", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "player_dujun", 
+            "week_date_limit": []
+        }, 
+        "4": {
+            "billboard_max_item_num": 0, 
+            "billboard_sort_type": 0, 
+            "desc": "", 
+            "encrypt": true, 
+            "game_mode_limit": 0, 
+            "key": 4, 
+            "max_value_limit_type": 0, 
+            "name": "\u6b66\u5c06\u519b\u9636\u7b49\u7ea7", 
+            "time_interval_limit": [], 
+            "type": 4, 
+            "value": "player_hero", 
+            "week_date_limit": []
+        }
+    }, 
+    "multi_keys_limit_config": {}, 
+    "open_archive_key": 0
+}

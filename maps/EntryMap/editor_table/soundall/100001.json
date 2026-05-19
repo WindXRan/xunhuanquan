@@ -1,0 +1,35 @@
+{
+    "_custom_": true, 
+    "_ref_": 100001, 
+    "description": 1907263041, 
+    "fade_in_time": 0, 
+    "fade_out_time": 0, 
+    "group": 1, 
+    "icon": 100000, 
+    "key": 100001, 
+    "kv": {}, 
+    "max_dist": 1000.0, 
+    "min_dist": 0, 
+    "name": 488571405, 
+    "priority": 0, 
+    "sound_id": 100001, 
+    "sound_id_list": {
+        "__tuple__": true, 
+        "items": [
+            {
+                "sound_id": 100001, 
+                "volume": 100
+            }
+        ]
+    }, 
+    "speed": 1, 
+    "suffix": "", 
+    "tags": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "total_time": 0.417361111111, 
+    "type": 1, 
+    "uid": "100001", 
+    "volume": 0.0
+}

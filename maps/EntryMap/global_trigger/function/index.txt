@@ -1,0 +1,7 @@
+{
+    "Lerp.folder": 0, 
+    "字符串转化.folder": 2, 
+    "常用.folder": 4, 
+    "游戏机制.folder": 3, 
+    "通知中心.folder": 1
+}

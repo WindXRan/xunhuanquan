@@ -1,0 +1,42 @@
+{
+    "describe": -412200599, 
+    "editor_res": false, 
+    "key": 203524, 
+    "map_name": "x1t3", 
+    "model_id": 504363, 
+    "name": -1727911417, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_Mob", 
+            "code_Chinese style", 
+            "code_Female", 
+            "code_Adult", 
+            "code_Strong", 
+            "code_Assassin", 
+            "code_Dagger", 
+            "code_Purple", 
+            "P3(\u4e09\u56fd\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/203524", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_group": 222, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Arms", 
+    "rigidbody_offset": [
+        0.0, 
+        0.5156000000000001, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_203524"
+}

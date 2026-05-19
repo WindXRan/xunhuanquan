@@ -1,0 +1,132 @@
+{
+    "column_width": {}, 
+    "table_data": {
+        "column_desc": {
+            "0": "", 
+            "1": "", 
+            "2": "", 
+            "3": "", 
+            "4": "", 
+            "5": "", 
+            "6": "", 
+            "7": ""
+        }, 
+        "data": [
+            [
+                "key", 
+                "name", 
+                "play_count", 
+                "play_count_win", 
+                "unlock", 
+                "upgrade", 
+                "unlock_count_play", 
+                "upgrade_count_play"
+            ], 
+            [
+                "int", 
+                "string", 
+                "int", 
+                "int", 
+                "bool", 
+                "bool", 
+                "int", 
+                "int"
+            ], 
+            [
+                "1", 
+                "\u6b65\u9a98", 
+                "0", 
+                "0", 
+                "true", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "2", 
+                "\u5f20\u9c81", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "3", 
+                "\u5341\u5e38\u4f8d", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "4", 
+                "\u8bb8\u52ad", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "5", 
+                "\u4f0a\u7c4d", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "6", 
+                "\u5b59\u4e7e", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "7", 
+                "\u7b80\u96cd", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "8", 
+                "\u9a6c\u94c1", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ], 
+            [
+                "9", 
+                "\u7504\u59ec", 
+                "0", 
+                "0", 
+                "false", 
+                "false", 
+                "0", 
+                "0"
+            ]
+        ], 
+        "key": [
+            0
+        ]
+    }, 
+    "table_type": 0, 
+    "tid": "f8e7846e-fdfc-49b9-a169-a782575f57d9"
+}

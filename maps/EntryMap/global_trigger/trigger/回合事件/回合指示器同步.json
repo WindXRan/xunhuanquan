@@ -1,0 +1,32 @@
+{
+    "action": [], 
+    "call_enabled": true, 
+    "condition": [], 
+    "enabled": true, 
+    "event": [
+        {
+            "args_list": [
+                {
+                    "arg_type": 100238, 
+                    "args_list": [
+                        1301487774
+                    ], 
+                    "sub_type": 1
+                }
+            ], 
+            "element_id": 280584377000001, 
+            "enable": true, 
+            "event_type": "RECEIVE_CUSTOM_EVENT"
+        }
+    ], 
+    "group_id": "9JHgGFA+EfCD0SfPzhbY18", 
+    "p_trigger_id": null, 
+    "trigger_id": 280584377, 
+    "trigger_name": "回合指示器同步", 
+    "valid": true, 
+    "var_data": [
+        {}, 
+        {}, 
+        []
+    ]
+}

@@ -1,0 +1,185 @@
+{
+    "adapt_mode": 2, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "adapter_option": [
+                true, 
+                false, 
+                false, 
+                false, 
+                208.0, 
+                480.0, 
+                604.0, 
+                604.0
+            ], 
+            "children": [], 
+            "event_list": [], 
+            "image": 107714, 
+            "name": "loss_\u80cc\u666f", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    676.0001, 
+                    50.0, 
+                    62.5926, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    712.0, 
+                    392.0
+                ]
+            }, 
+            "type": 4, 
+            "uid": "e35b1ffe-3472-443b-801a-96244184e296"
+        }, 
+        {
+            "adapter_option": [
+                true, 
+                false, 
+                false, 
+                false, 
+                600.0, 
+                416.0, 
+                874.0, 
+                874.0
+            ], 
+            "children": [], 
+            "disabled_font_color": {
+                "__tuple__": true, 
+                "items": [
+                    166, 
+                    166, 
+                    166, 
+                    255
+                ]
+            }, 
+            "disabled_picture": 134226641, 
+            "disabled_text": {
+                "__tuple__": true, 
+                "items": [
+                    "\u56de\u5230\u5e73\u53f0", 
+                    false
+                ]
+            }, 
+            "event_list": [
+                {
+                    "action_list": [
+                        {
+                            "anim_duration": 1.0, 
+                            "anim_id": null, 
+                            "anim_type": 0, 
+                            "comp": "c0d8021a-a41c-4aad-a516-ecdf03e74cb9", 
+                            "ease_type": 0, 
+                            "name": "BackToHall_4", 
+                            "open_timeline": true, 
+                            "type": 5
+                        }
+                    ], 
+                    "enabled": true, 
+                    "name": "\u9000\u51fa\u6e38\u620f", 
+                    "not_wait_network": false, 
+                    "sound_id": null, 
+                    "type": 1
+                }
+            ], 
+            "font": {
+                "__tuple__": true, 
+                "items": [
+                    "HKYuanW7", 
+                    24
+                ]
+            }, 
+            "name": "button_6", 
+            "normal_font_color": {
+                "__tuple__": true, 
+                "items": [
+                    189, 
+                    189, 
+                    189, 
+                    255
+                ]
+            }, 
+            "normal_picture": 134267881, 
+            "normal_text": {
+                "__tuple__": true, 
+                "items": [
+                    "\u56de\u5230\u5e73\u53f0", 
+                    false
+                ]
+            }, 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    448.0002, 
+                    50.0, 
+                    41.4815, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "press_font_color": {
+                "__tuple__": true, 
+                "items": [
+                    166, 
+                    166, 
+                    166, 
+                    255
+                ]
+            }, 
+            "press_picture": 134277005, 
+            "press_text": {
+                "__tuple__": true, 
+                "items": [
+                    "\u56de\u5230\u5e73\u53f0", 
+                    false
+                ]
+            }, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    172.0, 
+                    64.0
+                ]
+            }, 
+            "suspend_picture": 134237750, 
+            "suspend_text": {
+                "__tuple__": true, 
+                "items": [
+                    "\u56de\u5230\u5e73\u53f0", 
+                    false
+                ]
+            }, 
+            "touch_scale": {
+                "__tuple__": true, 
+                "items": [
+                    0.96, 
+                    0.96
+                ]
+            }, 
+            "type": 1, 
+            "uid": "16429fad-2bb0-4dd5-9773-32e3cd35248a"
+        }
+    ], 
+    "name": "loss", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "f5e50920-7b3d-4076-b6a8-599b70783552", 
+    "visible": true, 
+    "zorder": 500
+}

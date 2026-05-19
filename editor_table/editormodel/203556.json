@@ -1,0 +1,41 @@
+{
+    "describe": -1200087583, 
+    "editor_res": false, 
+    "key": 203556, 
+    "map_name": "x1t3", 
+    "model_id": 504476, 
+    "name": 840070151, 
+    "offical_tags": {
+        "__tuple__": true, 
+        "items": [
+            "code_Realistic", 
+            "code_NPC", 
+            "code_Chinese style", 
+            "code_Adult", 
+            "code_Male", 
+            "code_Superintendent", 
+            "code_Sword", 
+            "code_Brown", 
+            "P3(\u4e09\u56fd\u7cfb\u5217)"
+        ]
+    }, 
+    "preview_icon": "UP1ModelPreview/203556", 
+    "release_delete": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "res_group": 366, 
+    "res_identify": "all", 
+    "res_type": "code_Role,code_Npc", 
+    "rigidbody_offset": [
+        0.0, 
+        1.1757, 
+        0.0
+    ], 
+    "rigidbody_type": 3, 
+    "select_effect_scale": 1.0, 
+    "size": 1.0, 
+    "socket_info": {}, 
+    "source": "code_Source_Import", 
+    "uid": "editor_model_203556"
+}

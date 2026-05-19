@@ -1,0 +1,30 @@
+{
+    "ability_all": [
+        "\u7279\u6280", 
+        "\u5217\u4f20", 
+        "\u90e8\u7f72", 
+        "\u4e3b\u52a8", 
+        "\u88ab\u52a8", 
+        "\u666e\u653b", 
+        "\u901a\u7528"
+    ], 
+    "editor_item": [
+        "\u901a\u7528", 
+        "\u667a\u529b", 
+        "\u53ec\u5524", 
+        "\u7269\u653b", 
+        "\u7269\u5438", 
+        "\u653b\u51fb"
+    ], 
+    "editor_unit": [
+        "hero", 
+        "fake", 
+        "player", 
+        "\u666e\u901a\u654c\u4eba", 
+        "\u4f20\u9001\u5efa\u7b51", 
+        "\u53ec\u5524\u7269"
+    ], 
+    "modifier_all": [
+        "\u5217\u4f20"
+    ]
+}

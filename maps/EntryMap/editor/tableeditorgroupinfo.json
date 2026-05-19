@@ -1,0 +1,254 @@
+[
+ {
+  "__tuple__": true, 
+  "items": [
+   "26564957-b6b6-4dbc-bf14-f14a8a41e0c6", 
+   "challenge"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "725cfd3c-2da7-4432-857b-f4fccb62c19a", 
+   "dujun.pool"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "87673d4b-c00d-4313-b512-9909aad7f6cf", 
+   "dujun"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "75f7551d-f858-48ce-8db1-d96615ba287e", 
+   "enermy.pool_elite"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "2eb98d1e-816e-4167-bcee-7e412fa784f6", 
+   "enermy.pool_mob"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "682ea653-776d-4074-b519-0237f811c71e", 
+   "hero.pool"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "56a7fb5e-2332-4358-9d99-21a35664c5f0", 
+   "hero.pool_class_1"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "f5da6e63-2956-4dbd-a5e2-f5c88aabd795", 
+   "hero.pool_class_2"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "acfb3796-db23-4716-83cd-2d6fc8c9053b", 
+   "hero.pool_class_3"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "54d4a839-e325-414c-bd30-064fcfe0bb7f", 
+   "hero"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "8d68e58f-15a4-44fd-9180-5aaffd67505d", 
+   "item.pool"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "d428d582-e114-4101-ba64-15f421be1931", 
+   "item.pool_exclusive"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "0099f180-fccc-45c5-b447-4ce8d6b92626", 
+   "item"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "159fc682-fb6e-4f94-bfbb-6758726253c4", 
+   "item_exclusive"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "6d12abbe-808b-49d5-bbea-38d70442e105", 
+   "link.pool"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "56559f72-d8a3-4fd2-9f8d-8c12d4f505b5", 
+   "link"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "49b35321-f4d4-4dd7-8cb8-0dba92e01cfb", 
+   "player_cdk"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "cae2cb70-de1b-4569-9e1e-ed368f01d31a", 
+   "player_dujun"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "f5539a37-20fe-43da-b341-9bf2c8e9fefa", 
+   "player_game.mode"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "33e9d8ad-f3a5-483b-92a7-6543983f09c7", 
+   "player_hero"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "47f6047f-9ff9-4354-88de-19ffecd78447", 
+   "player_hero_effect"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "5700be94-dcbb-4353-b2f6-44060367c953", 
+   "player_trophy"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "b545684e-057c-489d-b3a9-59571043744a", 
+   "store_junxuguan"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "6d007c0b-bf7e-454e-a1e5-10928083a68b", 
+   "tech"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "1aa4f35a-8734-4a34-94fb-aeb5d35fafc7", 
+   "text_game.mode"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "ee677eee-3a43-41da-931d-4de6c9cbe1b3", 
+   "text_game.mode_sub"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "aec89071-b7f3-4400-acf2-c75b1cf258a5", 
+   "text_gamehud"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "a59295f5-ee91-4bb2-851c-39376e77996e", 
+   "text_menu"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "8642004c-11fe-4d5b-b025-b5804a77220e", 
+   "text_tips"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "91dc27ea-88d8-4f78-9ccf-6c6ec26e9bc6", 
+   "waves_normal_n1"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "3819d35d-147e-440f-9f18-ab7687d71baa", 
+   "waves_normal_n2"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "49ef092f-01a5-49a7-ba16-4a51e94510aa", 
+   "waves_normal_n3"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "c770c204-2e73-424e-b5cb-023792647b8a", 
+   "waves_normal_n4"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "5539ea8d-1a02-45f0-9cea-d6b85c0b49b6", 
+   "waves_normal_n5"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "6355df58-47d7-4b0c-ae8e-87c71a0c80fc", 
+   "waves_normal_n6"
+  ]
+ }, 
+ {
+  "__tuple__": true, 
+  "items": [
+   "921674bc-8a2f-463e-90be-63bd7356bf27", 
+   "player"
+  ]
+ }
+]

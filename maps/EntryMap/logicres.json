@@ -1,0 +1,3073 @@
+{
+    "1024": {}, 
+    "2048": {
+        "10007": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    2147483648
+                ]
+            }, 
+            "id": 10007, 
+            "name": "\u4e0a\u65b9\u5224\u5b9a", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -5, 
+                        2130370560
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        -27, 
+                        1469513728
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    9, 
+                    0
+                ]
+            }
+        }, 
+        "10008": {
+            "color": null, 
+            "height": {
+                "__tuple__": true, 
+                "items": [
+                    -2, 
+                    2147483648
+                ]
+            }, 
+            "id": 10008, 
+            "name": "\u4e0b\u65b9\u5224\u5b9a", 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -5, 
+                        2130370560
+                    ], 
+                    [
+                        0, 
+                        0
+                    ], 
+                    [
+                        36, 
+                        3616997376
+                    ]
+                ]
+            }, 
+            "sound": null, 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }, 
+            "type": 2048, 
+            "weather": 0, 
+            "width": {
+                "__tuple__": true, 
+                "items": [
+                    9, 
+                    0
+                ]
+            }
+        }
+    }, 
+    "4096": {}, 
+    "8192": {
+        "10001": {
+            "id": 10001, 
+            "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+            "road_point_list": [
+                {
+                    "child_index": 1, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -14, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                13, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 2, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -14, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                22, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 3, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -23, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                22, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 4, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -23, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                15, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 5, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                15, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 6, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 7, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 8, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 9, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 10, 
+                    "id": 10001, 
+                    "name": "\u73a9\u5bb6\u4e00\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -32, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }
+            ], 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }
+        }, 
+        "10002": {
+            "id": 10002, 
+            "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+            "road_point_list": [
+                {
+                    "child_index": 1, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                13, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                13, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 2, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                13, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                22, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 3, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                22, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                22, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 4, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                22, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                15, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 5, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                15, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 6, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 7, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 8, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 9, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 10, 
+                    "id": 10002, 
+                    "name": "\u73a9\u5bb6\u4e8c\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -32, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }
+            ], 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }
+        }, 
+        "10003": {
+            "id": 10003, 
+            "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+            "road_point_list": [
+                {
+                    "child_index": 1, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                13, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -14, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 2, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                13, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -23, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 3, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                22, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -23, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 4, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                22, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -16, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 5, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -16, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 6, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 7, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 8, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 9, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 10, 
+                    "id": 10003, 
+                    "name": "\u73a9\u5bb6\u4e09\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                31, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }
+            ], 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }
+        }, 
+        "10004": {
+            "id": 10004, 
+            "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+            "road_point_list": [
+                {
+                    "child_index": 1, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -14, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -14, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 2, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -14, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -23, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 3, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -23, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -23, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 4, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -23, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -16, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 5, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -16, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 6, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -29, 
+                                1065181184
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 7, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -29, 
+                                1073743872
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 8, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                28, 
+                                3212664832
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 9, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                28, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 10, 
+                    "id": 10004, 
+                    "name": "\u73a9\u5bb6\u56db\u8def\u5f84", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4286406656
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                31, 
+                                3221227520
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }
+            ], 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }
+        }, 
+        "10005": {
+            "id": 10005, 
+            "name": "\u5916\u5708\u9006\u65f6\u9488", 
+            "road_point_list": [
+                {
+                    "child_index": 1, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4277854208
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 2, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -35, 
+                                1056628736
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 3, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -35, 
+                                1056628736
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                39, 
+                                395771904
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 4, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4277854208
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                39, 
+                                395771904
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 5, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                34, 
+                                3204112384
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                39, 
+                                395771904
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 6, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                34, 
+                                3204112384
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 7, 
+                    "id": 10005, 
+                    "name": "\u5916\u5708\u9006\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                3, 
+                                4277854208
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }
+            ], 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }
+        }, 
+        "10006": {
+            "id": 10006, 
+            "name": "\u5916\u5708\u987a\u65f6\u9488", 
+            "road_point_list": [
+                {
+                    "child_index": 1, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4277854208
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 2, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                34, 
+                                3204112384
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 3, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                34, 
+                                3204112384
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                39, 
+                                395771904
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 4, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -1, 
+                                4277854208
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                39, 
+                                395771904
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 5, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -35, 
+                                1056628736
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                39, 
+                                395771904
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 6, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -35, 
+                                1056628736
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }, 
+                {
+                    "child_index": 7, 
+                    "id": 10006, 
+                    "name": "\u5916\u5708\u987a\u65f6\u9488", 
+                    "placed_lock": false, 
+                    "placed_visibility": true, 
+                    "pos": {
+                        "__tuple__": true, 
+                        "items": [
+                            [
+                                -5, 
+                                4277854208
+                            ], 
+                            [
+                                0, 
+                                0
+                            ], 
+                            [
+                                -31, 
+                                2543255552
+                            ]
+                        ]
+                    }, 
+                    "type": 8192
+                }
+            ], 
+            "tags": {
+                "__tuple__": true, 
+                "items": []
+            }
+        }
+    }, 
+    "32768": {
+        "9999": {
+            "camera_dist": 20.0, 
+            "far": 100.0, 
+            "focus_max_dist": 30.0, 
+            "focus_min_dist": 10.0, 
+            "focus_x": 0.0, 
+            "focus_y": 0.0, 
+            "focus_z": 0.0, 
+            "fov": 42.0, 
+            "fov_disabled": true, 
+            "id": 9999, 
+            "is_origin_cam": true, 
+            "is_ortho": false, 
+            "name": "\u521d\u59cb\u955c\u5934", 
+            "ortho_scale": 1.0, 
+            "pitch": 1.04719755705446, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": true, 
+            "type": 32768, 
+            "yaw": 0.0
+        }, 
+        "10009": {
+            "camera_dist": 20, 
+            "far": 100, 
+            "focus_max_dist": null, 
+            "focus_min_dist": null, 
+            "focus_x": -18.259769518859684, 
+            "focus_y": 5.111999712426041e-11, 
+            "focus_z": 20.484958739898246, 
+            "fov": 42.0, 
+            "fov_disabled": null, 
+            "id": 10009, 
+            "is_origin_cam": false, 
+            "is_ortho": null, 
+            "name": "\u73a9\u5bb6\u4e00\u955c\u5934", 
+            "ortho_scale": 1, 
+            "pitch": 1.04719755705446, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": false, 
+            "type": 32768, 
+            "yaw": 0.0
+        }, 
+        "10010": {
+            "camera_dist": 20, 
+            "far": 100, 
+            "focus_max_dist": null, 
+            "focus_min_dist": null, 
+            "focus_x": 18.240230481140316, 
+            "focus_y": 5.111999712426041e-11, 
+            "focus_z": 20.484958739898246, 
+            "fov": 42.0, 
+            "fov_disabled": null, 
+            "id": 10010, 
+            "is_origin_cam": false, 
+            "is_ortho": null, 
+            "name": "\u73a9\u5bb6\u4e8c\u955c\u5934", 
+            "ortho_scale": 1, 
+            "pitch": 1.04719755705446, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": false, 
+            "type": 32768, 
+            "yaw": 0.0
+        }, 
+        "10011": {
+            "camera_dist": 20, 
+            "far": 100, 
+            "focus_max_dist": null, 
+            "focus_min_dist": null, 
+            "focus_x": 18.240230639383874, 
+            "focus_y": 0.0, 
+            "focus_z": -20.515041442633397, 
+            "fov": 42.0, 
+            "fov_disabled": null, 
+            "id": 10011, 
+            "is_origin_cam": false, 
+            "is_ortho": null, 
+            "name": "\u73a9\u5bb6\u4e09\u955c\u5934", 
+            "ortho_scale": 1, 
+            "pitch": 1.04719755705446, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": false, 
+            "type": 32768, 
+            "yaw": 3.14159267116338
+        }, 
+        "10012": {
+            "camera_dist": 20, 
+            "far": 100, 
+            "focus_max_dist": null, 
+            "focus_min_dist": null, 
+            "focus_x": -18.259769360616126, 
+            "focus_y": 0.0, 
+            "focus_z": -20.515041442633397, 
+            "fov": 42.0, 
+            "fov_disabled": null, 
+            "id": 10012, 
+            "is_origin_cam": false, 
+            "is_ortho": null, 
+            "name": "\u73a9\u5bb6\u56db\u955c\u5934", 
+            "ortho_scale": 1, 
+            "pitch": 1.04719755705446, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "roll": 0.0, 
+            "set_camera_conf_realtime": false, 
+            "type": 32768, 
+            "yaw": 3.14159267116338
+        }
+    }, 
+    "65536": {}, 
+    "131072": {
+        "10013": {
+            "auto_on_terrain": false, 
+            "id": 10013, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.8745098039215686, 
+                    0.0392156862745098, 
+                    0.0392156862745098
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -3, 
+                        2928598549
+                    ], 
+                    [
+                        9, 
+                        1374420992
+                    ], 
+                    [
+                        -58, 
+                        199391669
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10014": {
+            "auto_on_terrain": false, 
+            "id": 10014, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.4117647111415863, 
+                    0.12156862765550613
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -9, 
+                        4091970069
+                    ], 
+                    [
+                        12, 
+                        2705858560
+                    ], 
+                    [
+                        -45, 
+                        4081203637
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10015": {
+            "auto_on_terrain": false, 
+            "id": 10015, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.5568627715110779, 
+                    0.14901961386203766
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        11, 
+                        2220786197
+                    ], 
+                    [
+                        12, 
+                        1760964608
+                    ], 
+                    [
+                        -46, 
+                        1876195765
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10016": {
+            "auto_on_terrain": false, 
+            "id": 10016, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.35686275362968445, 
+                    0.08235294371843338
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 2000.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 30.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        2, 
+                        846336533
+                    ], 
+                    [
+                        10, 
+                        0
+                    ], 
+                    [
+                        4, 
+                        172784053
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10017": {
+            "auto_on_terrain": false, 
+            "id": 10017, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -14, 
+                        2608353813
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -50, 
+                        2766584245
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10018": {
+            "auto_on_terrain": false, 
+            "id": 10018, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 400.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -23, 
+                        3797496341
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -50, 
+                        2510666165
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10019": {
+            "auto_on_terrain": false, 
+            "id": 10019, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        19, 
+                        730878485
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -48, 
+                        1418279349
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10020": {
+            "auto_on_terrain": false, 
+            "id": 10020, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        42, 
+                        1955090965
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -49, 
+                        588200373
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10021": {
+            "auto_on_terrain": false, 
+            "id": 10021, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        53, 
+                        1648235029
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -51, 
+                        1858337205
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10022": {
+            "auto_on_terrain": false, 
+            "id": 10022, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -14, 
+                        3085677077
+                    ], 
+                    [
+                        12, 
+                        3049455616
+                    ], 
+                    [
+                        -53, 
+                        1438120373
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10023": {
+            "auto_on_terrain": false, 
+            "id": 10023, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        17, 
+                        4045677077
+                    ], 
+                    [
+                        12, 
+                        3049455616
+                    ], 
+                    [
+                        -52, 
+                        100891061
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10024": {
+            "auto_on_terrain": false, 
+            "id": 10024, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        34, 
+                        3706966549
+                    ], 
+                    [
+                        12, 
+                        3049455616
+                    ], 
+                    [
+                        -55, 
+                        1615051189
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10025": {
+            "auto_on_terrain": false, 
+            "id": 10025, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -46, 
+                        1796411925
+                    ], 
+                    [
+                        10, 
+                        3693707264
+                    ], 
+                    [
+                        3, 
+                        3367106997
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10026": {
+            "auto_on_terrain": false, 
+            "id": 10026, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        61, 
+                        2950681109
+                    ], 
+                    [
+                        12, 
+                        3049455616
+                    ], 
+                    [
+                        -41, 
+                        738965941
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10027": {
+            "auto_on_terrain": false, 
+            "id": 10027, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        62, 
+                        2342834709
+                    ], 
+                    [
+                        12, 
+                        3049455616
+                    ], 
+                    [
+                        -19, 
+                        71006645
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10028": {
+            "auto_on_terrain": false, 
+            "id": 10028, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        51, 
+                        617943573
+                    ], 
+                    [
+                        10, 
+                        3564855296
+                    ], 
+                    [
+                        4, 
+                        822892981
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3350869854
+                ]
+            }
+        }, 
+        "10029": {
+            "auto_on_terrain": false, 
+            "id": 10029, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9764705896377563, 
+                    0.45490196347236633, 
+                    0.45490196347236633
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 1500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e5\u00b0\u008f\u00e7\u00a5\u00ad\u00e5\u009d\u009b\u00e5\u0085\u00891", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -9, 
+                        858305045
+                    ], 
+                    [
+                        5, 
+                        0
+                    ], 
+                    [
+                        -10, 
+                        1705458101
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    -1, 
+                    3714738227
+                ]
+            }
+        }, 
+        "10030": {
+            "auto_on_terrain": false, 
+            "id": 10030, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9764705896377563, 
+                    0.45490196347236633, 
+                    0.45490196347236633
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 1500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e5\u00b0\u008f\u00e7\u00a5\u00ad\u00e5\u009d\u009b\u00e5\u0085\u00891", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        13, 
+                        1023853077
+                    ], 
+                    [
+                        5, 
+                        0
+                    ], 
+                    [
+                        -10, 
+                        1527380405
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    787392256
+                ]
+            }
+        }, 
+        "10031": {
+            "auto_on_terrain": false, 
+            "id": 10031, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9764705896377563, 
+                    0.45490196347236633, 
+                    0.45490196347236633
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 1500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e5\u00b0\u008f\u00e7\u00a5\u00ad\u00e5\u009d\u009b\u00e5\u0085\u00891", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        13, 
+                        1014358549
+                    ], 
+                    [
+                        5, 
+                        0
+                    ], 
+                    [
+                        17, 
+                        3481549237
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    3383961831
+                ]
+            }
+        }, 
+        "10032": {
+            "auto_on_terrain": false, 
+            "id": 10032, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 300.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -54, 
+                        2037551637
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -42, 
+                        4065360309
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10033": {
+            "auto_on_terrain": false, 
+            "id": 10033, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 300.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -49, 
+                        2213466645
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        -50, 
+                        3993156021
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10034": {
+            "auto_on_terrain": false, 
+            "id": 10034, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 300.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -53, 
+                        1986794005
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        20, 
+                        3533896117
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10035": {
+            "auto_on_terrain": false, 
+            "id": 10035, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.9921568632125854, 
+                    0.16470588743686676, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 300.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e7\u0082\u00b9\u00e5\u0085\u0089\u00e6\u00ba\u0090", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -54, 
+                        1255543317
+                    ], 
+                    [
+                        5, 
+                        2748790784
+                    ], 
+                    [
+                        47, 
+                        1574582709
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }, 
+        "10036": {
+            "auto_on_terrain": false, 
+            "id": 10036, 
+            "light_cast_shadow": false, 
+            "light_color": {
+                "__tuple__": true, 
+                "items": [
+                    0.996078431372549, 
+                    0.596078431372549, 
+                    0.0
+                ]
+            }, 
+            "light_inner_angle": 60.0, 
+            "light_intensity": 1500.0, 
+            "light_out_angle": 90.0, 
+            "light_range": 10.0, 
+            "name": "\u00e5\u00b0\u008f\u00e7\u00a5\u00ad\u00e5\u009d\u009b\u00e5\u0085\u00891", 
+            "pitch": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "placed_lock": false, 
+            "placed_visibility": true, 
+            "pos": {
+                "__tuple__": true, 
+                "items": [
+                    [
+                        -9, 
+                        1645482517
+                    ], 
+                    [
+                        5, 
+                        0
+                    ], 
+                    [
+                        17, 
+                        2322487733
+                    ]
+                ]
+            }, 
+            "roll": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }, 
+            "type": 131072, 
+            "use_lumens": true, 
+            "yaw": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0
+                ]
+            }
+        }
+    }, 
+    "262144": {}, 
+    "1048576": {}, 
+    "2097152": {}, 
+    "4194304": {}, 
+    "134217728": {}
+}

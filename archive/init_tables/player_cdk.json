@@ -1,0 +1,32 @@
+{
+    "column_width": {}, 
+    "table_data": {
+        "column_desc": {
+            "0": "", 
+            "1": "", 
+            "2": ""
+        }, 
+        "data": [
+            [
+                "key", 
+                "cdkey", 
+                "unlock"
+            ], 
+            [
+                "string", 
+                "string", 
+                "bool"
+            ], 
+            [
+                "txgx666", 
+                "txgx666", 
+                "false"
+            ]
+        ], 
+        "key": [
+            0
+        ]
+    }, 
+    "table_type": 0, 
+    "tid": "32aa86c8-2492-47a1-9946-e3349a6e8912"
+}

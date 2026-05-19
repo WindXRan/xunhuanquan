@@ -1,0 +1,190 @@
+{
+    "adapt_mode": 2, 
+    "anim_data": {}, 
+    "auto_create": true, 
+    "children": [
+        {
+            "adapter_option": [
+                true, 
+                true, 
+                true, 
+                true, 
+                0.0, 
+                0.0, 
+                -0.0001, 
+                0.0001
+            ], 
+            "children": [], 
+            "event_list": [], 
+            "image": 109943, 
+            "name": "\u80cc\u666f_IMG", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    540.0, 
+                    50.0, 
+                    50.0, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    1920.0, 
+                    1080.0
+                ]
+            }, 
+            "type": 4, 
+            "uid": "71050096-c1a6-4a5c-b81b-a843e4e6e022"
+        }, 
+        {
+            "adapter_option": [
+                false, 
+                true, 
+                true, 
+                true, 
+                670.0, 
+                110.0, 
+                200.0, 
+                200.0
+            ], 
+            "alignment": {
+                "__tuple__": true, 
+                "items": [
+                    2, 
+                    8
+                ]
+            }, 
+            "children": [], 
+            "event_list": [], 
+            "font": {
+                "__tuple__": true, 
+                "items": [
+                    "HKSongW9", 
+                    32
+                ]
+            }, 
+            "line_space": {
+                "__tuple__": true, 
+                "items": [
+                    5, 
+                    0
+                ]
+            }, 
+            "name": "\u5c0f\u63d0\u793a_TEXT", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    960.0, 
+                    260.0003, 
+                    50.0, 
+                    24.0741, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    1520.0, 
+                    300.0
+                ]
+            }, 
+            "text": {
+                "__tuple__": true, 
+                "items": [
+                    "\u7ef4\u57fa\u767e\u79d1\u6587\u6848", 
+                    false
+                ]
+            }, 
+            "type": 3, 
+            "uid": "fa905d6d-e342-4840-90a9-a69c65b205a5"
+        }, 
+        {
+            "adapter_option": [
+                false, 
+                true, 
+                false, 
+                true, 
+                970.0, 
+                10.0, 
+                1610.0, 
+                10.0
+            ], 
+            "alignment": {
+                "__tuple__": true, 
+                "items": [
+                    4, 
+                    16
+                ]
+            }, 
+            "children": [], 
+            "event_list": [], 
+            "font": {
+                "__tuple__": true, 
+                "items": [
+                    "HKSongW9", 
+                    36
+                ]
+            }, 
+            "font_color": {
+                "__tuple__": true, 
+                "items": [
+                    233, 
+                    203, 
+                    147, 
+                    255
+                ]
+            }, 
+            "name": "\u52a0\u8f7d\u63d0\u793a_TEXT", 
+            "open_adapter": true, 
+            "pos_data": {
+                "__tuple__": true, 
+                "items": [
+                    1760.0006, 
+                    60.0005, 
+                    91.6667, 
+                    5.5556, 
+                    1, 
+                    1
+                ]
+            }, 
+            "prefab_sub_key": null, 
+            "scene_ui_name": null, 
+            "size": {
+                "__tuple__": true, 
+                "items": [
+                    300.0, 
+                    100.0
+                ]
+            }, 
+            "text": {
+                "__tuple__": true, 
+                "items": [
+                    "\u6e38\u620f\u52a0\u8f7d\u4e2d...", 
+                    false
+                ]
+            }, 
+            "type": 3, 
+            "typewriter_effect": 1, 
+            "typewriter_space": 0.2, 
+            "uid": "d6cc6b30-c500-426f-959a-eeba8510ac55"
+        }
+    ], 
+    "name": "A4.GameLoading", 
+    "opacity": 1.0, 
+    "script_name": "", 
+    "type": 2, 
+    "ui_anims": [], 
+    "uid": "5abc893f-2920-413d-8b33-3a6f9f274f8f", 
+    "visible": true, 
+    "zorder": 400
+}

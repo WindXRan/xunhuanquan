@@ -1,0 +1,93 @@
+{
+    "local_variable": {
+        "1970880513": {
+            "variable_dict": {
+                "INTEGER": {
+                    "\u73a9\u5bb6id": 0
+                }
+            }, 
+            "variable_length_dict": {
+                "\u73a9\u5bb6id": 0
+            }
+        }
+    }, 
+    "trigger_dict": {
+        "1970880513": {
+            "action": [
+                {
+                    "action_type": "SET_VARIABLE", 
+                    "args_list": [
+                        {
+                            "arg_type": 100030, 
+                            "args_list": [
+                                [
+                                    "INTEGER", 
+                                    "\u73a9\u5bb6id", 
+                                    "local"
+                                ]
+                            ], 
+                            "sub_type": 1
+                        }, 
+                        {
+                            "arg_type": 100002, 
+                            "args_list": [], 
+                            "sub_type": "GET_INTEGER_KV"
+                        }
+                    ], 
+                    "bp": false, 
+                    "element_id": 1970880513000009, 
+                    "enable": true
+                }
+            ], 
+            "call_enabled": true, 
+            "condition": [], 
+            "enabled": true, 
+            "event": [
+                {
+                    "args_list": [], 
+                    "element_id": 1970880513000003, 
+                    "enable": true, 
+                    "event_type": "ABILITY_PS_START"
+                }
+            ], 
+            "group_id": 134273842, 
+            "p_trigger_id": null, 
+            "trigger_id": 1970880513, 
+            "trigger_name": "\u65bd\u6cd5\u5f00\u59cb", 
+            "valid": false, 
+            "var_data": [
+                {
+                    "INTEGER": {
+                        "\u73a9\u5bb6id": 0
+                    }
+                }, 
+                {
+                    "\u73a9\u5bb6id": 0
+                }, 
+                [
+                    "\u73a9\u5bb6id"
+                ]
+            ]
+        }
+    }, 
+    "trigger_group_info": [
+        {
+            "_trigger_group_": true, 
+            "group": [
+                {
+                    "__tuple__": true, 
+                    "items": [
+                        1970880513, 
+                        "\u65bd\u6cd5\u5f00\u59cb"
+                    ]
+                }
+            ], 
+            "key": 134273842, 
+            "name": "134273842"
+        }
+    ], 
+    "trigger_version": "1.2", 
+    "variable_dict": {}, 
+    "variable_group_info": [], 
+    "variable_length_dict": {}
+}

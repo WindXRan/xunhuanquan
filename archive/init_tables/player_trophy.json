@@ -1,0 +1,21 @@
+{
+    "column_width": {}, 
+    "table_data": {
+        "column_desc": {
+            "0": ""
+        }, 
+        "data": [
+            [
+                "key"
+            ], 
+            [
+                "int"
+            ]
+        ], 
+        "key": [
+            0
+        ]
+    }, 
+    "table_type": 0, 
+    "tid": "df05b50a-f0ed-46ed-ab60-69a8024f7b1b"
+}

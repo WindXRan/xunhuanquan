@@ -1,0 +1,146 @@
+{
+    "_custom_": true, 
+    "_ref_": 134233468, 
+    "async_effect": false, 
+    "description": -572323187, 
+    "effect_destroy_way_is_immediately": false, 
+    "effect_foes": [
+        103457, 
+        [
+            0.0, 
+            0.0, 
+            0.0
+        ], 
+        [
+            0.0, 
+            0.0, 
+            0.0
+        ], 
+        [
+            2.0, 
+            2.0, 
+            2.0
+        ], 
+        1.0, 
+        {
+            "anim": "idle1", 
+            "base_color_mod": 1, 
+            "base_tint_color": {
+                "__tuple__": true, 
+                "items": [
+                    255, 
+                    255, 
+                    255, 
+                    0.5
+                ]
+            }, 
+            "is_loop": true, 
+            "model": 103014, 
+            "model_opacity": 1, 
+            "offset": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0, 
+                    0
+                ]
+            }, 
+            "rotate": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0, 
+                    0
+                ]
+            }, 
+            "scale": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0, 
+                    0
+                ]
+            }, 
+            "use_base_tint_color": false
+        }
+    ], 
+    "effect_friend": [
+        103457, 
+        [
+            0.0, 
+            0.0, 
+            0.0
+        ], 
+        [
+            0.0, 
+            0.0, 
+            0.0
+        ], 
+        [
+            2.0, 
+            2.0, 
+            2.0
+        ], 
+        1.0, 
+        {
+            "anim": "idle1", 
+            "base_color_mod": 1, 
+            "base_tint_color": {
+                "__tuple__": true, 
+                "items": [
+                    255, 
+                    255, 
+                    255, 
+                    0.5
+                ]
+            }, 
+            "is_loop": true, 
+            "model": 103014, 
+            "model_opacity": 1, 
+            "offset": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0, 
+                    0
+                ]
+            }, 
+            "rotate": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0, 
+                    0
+                ]
+            }, 
+            "scale": {
+                "__tuple__": true, 
+                "items": [
+                    0, 
+                    0, 
+                    0
+                ]
+            }, 
+            "use_base_tint_color": false
+        }
+    ], 
+    "icon": 100000, 
+    "key": 134233468, 
+    "kv": {}, 
+    "max_duration": 60, 
+    "move_channel": 0, 
+    "move_limitation": 3, 
+    "name": 766082935, 
+    "poolable": 0, 
+    "sfx_loop": false, 
+    "sound_event_list": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "suffix": "\u5173\u94f6\u5c4f", 
+    "tags": {
+        "__tuple__": true, 
+        "items": []
+    }, 
+    "uid": "134233468"
+}
